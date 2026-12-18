@@ -84,3 +84,20 @@ Bei Hex-Befehlen gibt der dritte Parameter den erwarteten Antwortcode an. **0** 
 ## Fehler und weitere Modelle melden
 
 Melde Fehler und bestätigte Modellkompatibilität über [GitHub Issues](https://github.com/Sol-IoTiv/symcon-iiyama-lan/issues). Gib das genaue Displaymodell, die Firmware, die LAN-Protokollversion, deine Symcon-Version und den Modul-Build an. Beschreibe die Schritte, das erwartete Ergebnis und was das Display tatsächlich macht. Entferne interne IP-Adressen und Zugangsdaten aus Screenshots und Protokollen.
+
+## ❤️ Unterstützung
+
+Wenn dir dieses Projekt hilft, kannst du [die Weiterentwicklung über PayPal unterstützen](https://paypal.me/pesensie).
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://paypal.me/pesensie"><img src="imgs/paypal_logo.png" alt="Mit PayPal spenden" width="360"></a>
+    </td>
+    <td align="center">
+      <a href="https://paypal.me/pesensie"><img src="imgs/paypal_qr.png" alt="QR-Code zu PayPal.Me für @pesensie" width="132"></a>
+    </td>
+  </tr>
+</table>
+
+> ☕ Vielen Dank für deine Unterstützung!
